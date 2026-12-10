@@ -1,0 +1,102 @@
+// font-size -------
+$f12: 0.75rem;
+$f13: 0.8125rem;
+$f14: 0.875rem;
+$f15: 0.9375rem;
+$f16: 1rem;
+$f17: 1.0625rem;
+$f18: 1.125rem;
+$f19: 1.1875rem;
+$f20: 1.25rem;
+$f21: 1.3125rem;
+$f22: 1.375rem;
+$f23: 1.4375rem;
+$f24: 1.5rem;
+$f25: 1.5625rem;
+$f27: 1.6875rem;
+$f28: 1.75rem;
+$f29: 1.8125rem;
+$f30: 1.875rem;
+$f32: 2rem;
+$f35: 2.1875rem;
+$f36: 2.25rem;
+$f40: 2.5rem;
+$f48: 3rem;
+$f52: 3.25rem;
+$f64: 4rem;
+$f72: 4.5rem;
+
+// -------
+
+.d_flex {
+  display: flex;
+}
+
+.mb_0 {
+  margin-bottom: 0 !important;
+}
+
+.mb_3 {
+  margin-bottom: 3rem !important;
+}
+
+.stop_scroll {
+  overflow-y: hidden !important;
+  touch-action: none;
+  -ms-touch-action: none;
+}
+
+// -------
+$brown_d1: #786b61;
+$brown_main: #aca199;
+$brown_l1: #fffaf7;
+$brown_l2: #e6e6e6;
+$brown_l3: #d6d0cc;
+
+$gray_main: #4e4e4e;
+$gray_l1: #4d4d4d;
+$red_main: #e70012;
+$orange_main: rgba(241, 90, 36, 0.75);
+
+// rwd -------
+@mixin rwd_1280 {
+  @media screen and (max-width: 1280px) {
+    @content;
+  }
+}
+
+@mixin rwd_1200 {
+  @media screen and (max-width: 1200px) {
+    @content;
+  }
+}
+
+@mixin rwd_1024 {
+  @media screen and (max-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin rwd_950 {
+  @media screen and (max-width: 950px) {
+    @content;
+  }
+}
+
+@mixin rwd_768 {
+  @media screen and (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin rwd_500 {
+  @media screen and (max-width: 500px) {
+    @content;
+  }
+}
+
+@mixin rwd_375 {
+  @media screen and (max-width: 375px) {
+    @content;
+  }
+}
